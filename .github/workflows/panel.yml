@@ -1,0 +1,50 @@
+name: Panel
+
+on:
+  schedule:
+    - cron: "17,47 * * * *"
+  push:
+    branches: [main]
+    paths: ["skrip/**", "data/**", ".github/workflows/panel.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: panel
+
+jobs:
+  panel:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7.0.1
+      # Data terakhir dipakai lagi kalau salah satu sumber sedang gagal.
+      - name: Ambil data terakhir
+        run: |
+          mkdir -p dist
+          if git fetch --depth=1 origin output; then
+            for f in data.json snake-mentah.svg; do
+              git show "FETCH_HEAD:$f" > "dist/$f" || rm -f "dist/$f"
+            done
+          fi
+      - uses: Platane/snk/svg-only@v3.5.0
+        continue-on-error: true
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: dist/snake-mentah.svg
+      - name: Gambar panel
+        run: node skrip/panel.mjs dist
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      # Cabang output selalu berisi satu commit, jadi riwayat repo tidak membengkak.
+      - name: Terbitkan ke cabang output
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout --orphan terbit
+          git rm -rfq --cached .
+          git add -f dist
+          tree=$(git write-tree --prefix=dist/)
+          git push --force origin "$(git commit-tree "$tree" -m "Perbarui panel"):refs/heads/output"

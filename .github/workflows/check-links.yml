@@ -19,5 +19,5 @@ jobs:
       - uses: lycheeverse/lychee-action@v2.9.0
         with:
           # LinkedIn answers automated requests with 999, so it cannot be checked here.
-          args: --no-progress --max-retries 3 --timeout 30 --exclude linkedin.com README.md README.id.md
+          args: --no-progress --max-retries 3 --timeout 30 --exclude linkedin.com README.md
           fail: true
