@@ -44,10 +44,13 @@ tombol("situs", "Open website", "language", 3, 0); tombol("linkedin", "LinkedIn"
 tombol("bintang", "Add my star", "star", 1, 0, UTAMA);
 
 /* Pita keterangan: nama karya, satu baris fungsi, dan gambar kecil yang menjelaskan isinya. */
+const pasang = (...n) => (x, y) => `<g transform="translate(${x} ${y})">${n.map((s, i) => logo(s, -78 + i * 92, -32, 64, W.krem)).join("")}</g>`;
 const GAMBAR = {
   gis: (x, y) => `<g transform="translate(${x} ${y})">${[76, 52, 28].map((r, i) => `<circle class="rd" style="animation-delay:${i * -0.8}s" r="${r}" fill="none" stroke="${W.toska}" stroke-width="3"/>`).join("")}<path class="rt" pathLength="1" d="M0 0L18-20L40-14L58-44" fill="none" stroke="${W.oranye}" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle r="9" fill="${W.krem}"/><circle cx="58" cy="-44" r="8" fill="${W.oranye}"/></g>`,
   pkm: (x, y) => { const r = acak(9); return `<g transform="translate(${x} ${y})">${Array.from({ length: 16 }, () => `<circle cx="${(r() * 260 - 130).toFixed(0)}" cy="${(r() * 150 - 78).toFixed(0)}" r="1.4" fill="${W.krem}" opacity=".6"/>`).join("")}<circle r="44" fill="${W.toska}"/>${[-28, 28].map((d, i) => `<g transform="rotate(${d}) scale(1 .42)"><circle r="88" fill="none" stroke="${W.krem}" stroke-width="1.5" opacity=".55"/><g class="or" style="animation-duration:${9 + i * 4}s">${[0, 120, 240].map((q) => `<circle cx="${(88 * Math.cos(q * Math.PI / 180)).toFixed(1)}" cy="${(88 * Math.sin(q * Math.PI / 180)).toFixed(1)}" r="7" fill="${W.oranye}"/>`).join("")}</g></g>`).join("")}</g>`; },
-  abi: (x, y) => `<g transform="translate(${x} ${y})">${["nextdotjs", "prisma"].filter((s) => LOGO.logo[s]).map((s, i) => logo(s, -78 + i * 92, -32, 64, W.krem)).join("")}</g>`,
+  abi: pasang("nextdotjs", "prisma"),
+  bisindo: pasang("mediapipe", "onnx"),
+  berkas: pasang("react", "flask"),
 };
 /* Semua kartu 1200 x 300, dan 600 x 300 di ponsel, sama dengan panel langsung. */
 function pita(n, nama, baris) {
@@ -56,6 +59,8 @@ function pita(n, nama, baris) {
   tulis(`pita-${n}`, svg(1200, 300, `${T(nama, 48, 128, 52, { f: "judul" })}${baris.map((s, i) => T(s, 48, 180 + i * 38, 28, { maks: 800 })).join("")}${g(1006, 150, 1.45)}`, { judul, css }));
   tulis(`pita-${n}-hp`, svg(600, 300, `${T(nama, 32, 58, 33, { f: "judul", maks: 540 })}${baris.map((s, i) => T(s, 32, 98 + i * 32, 23.5, { maks: 540 })).join("")}${g(480, 214, 0.9)}`, { judul, css }));
 }
+pita("bisindo", "BISINDO Lens", ["A camera tool for the Indonesian Sign", "Language alphabet. Runs in the browser."]);
+pita("berkas", "Berkas", ["A workspace that arranges public traces", "into a graph. Interface demo."]);
 pita("gis", "GIS SPPG Mataram", ["A map of schools and public nutrition kitchens", "in Mataram. Team of three."]);
 pita("abi", "Internship, PT Abi Group", ["The company website, from interface to server.", "January to February 2026."]);
 pita("pkm", "PKM-GFT incentive 2026", ["A written proposal for nanosatellites", "that monitor Indonesia's atmosphere."]);

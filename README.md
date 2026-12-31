@@ -20,11 +20,11 @@ UI/UX designer and web developer in Lombok, Indonesia. Informatics student at th
 
 ## Work
 
-<a href="https://garis-rinjani.pages.dev"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/karya/garis-rinjani-kartu-diam.webp"><source media="(max-width: 767px)" srcset="assets/karya/garis-rinjani-hp.webp"><img src="assets/karya/garis-rinjani.webp" width="100%" alt="Garis Rinjani, a 3D map of Lombok with weather and earthquakes from BMKG"></picture></a>
+<a href="https://garis-rinjani.pages.dev"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/karya/garis-rinjani-kartu-diam.webp"><source type="image/avif" media="(max-width: 767px)" srcset="assets/karya/garis-rinjani-hp.avif"><source type="image/avif" srcset="assets/karya/garis-rinjani.avif"><img src="assets/karya/garis-rinjani-kartu-diam.webp" width="100%" alt="Garis Rinjani, a 3D map of Lombok with weather and earthquakes from BMKG"></picture></a>
 
-<a href="https://bisindo-lens.vercel.app"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/karya/bisindo-lens-kartu-diam.webp"><source media="(max-width: 767px)" srcset="assets/karya/bisindo-lens-hp.webp"><img src="assets/karya/bisindo-lens.webp" width="100%" alt="BISINDO Lens reading letters from a hand skeleton"></picture></a>
+<a href="https://bisindo-lens.vercel.app"><picture><source media="(max-width: 767px)" srcset="assets/pita-bisindo-hp.svg"><img src="assets/pita-bisindo.svg" width="100%" alt="BISINDO Lens"></picture></a>
 
-<a href="https://nexus-osint-lyart.vercel.app"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/karya/berkas-kartu-diam.webp"><source media="(max-width: 767px)" srcset="assets/karya/berkas-hp.webp"><img src="assets/karya/berkas.webp" width="100%" alt="Berkas building a graph for an example.com sample case"></picture></a>
+<a href="https://nexus-osint-lyart.vercel.app"><picture><source media="(max-width: 767px)" srcset="assets/pita-berkas-hp.svg"><img src="assets/pita-berkas.svg" width="100%" alt="Berkas"></picture></a>
 
 <a href="https://github.com/zyelda/gis-sppg-sekolah"><picture><source media="(max-width: 767px)" srcset="assets/pita-gis-hp.svg"><img src="assets/pita-gis.svg" width="100%" alt="GIS SPPG Mataram"></picture></a>
 
