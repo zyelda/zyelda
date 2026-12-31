@@ -1,0 +1,23 @@
+name: Check links
+
+on:
+  push:
+    branches: [main]
+    paths: ["**.md", "assets/**", ".github/workflows/check-links.yml"]
+  schedule:
+    - cron: "0 1 1 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - uses: lycheeverse/lychee-action@v2.9.0
+        with:
+          # LinkedIn answers automated requests with 999, so it cannot be checked here.
+          args: --no-progress --max-retries 3 --timeout 30 --exclude linkedin.com README.md README.id.md
+          fail: true
