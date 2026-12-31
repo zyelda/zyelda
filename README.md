@@ -1,7 +1,7 @@
-<h1><img src="https://raw.githubusercontent.com/zyelda/zyelda/output/header.svg" width="100%" alt="Aditias Zulmatoriq"></h1>
+<h1><picture><img src="https://raw.githubusercontent.com/zyelda/zyelda/output/header.svg" width="100%" alt="Aditias Zulmatoriq"></picture></h1>
 
 <details>
-<summary><img src="assets/tombol-bahasa-id.svg" height="42" alt="Bahasa Indonesia"></summary>
+<summary><picture><img src="assets/tombol-bahasa-id.svg" height="42" alt="Bahasa Indonesia"></picture></summary>
 
 <br>
 
@@ -18,7 +18,7 @@ Desainer UI/UX dan pengembang web di Lombok. Mahasiswa Teknik Informatika Univer
 <a href="https://www.linkedin.com/in/aditias-zulmatoriq-5174752a6"><img src="assets/tombol-linkedin.svg" height="42" alt="LinkedIn"></a>
 <a href="mailto:zulmatoriq123@gmail.com"><img src="assets/tombol-email-id.svg" height="42" alt="Kirim email"></a>
 
-<img src="https://raw.githubusercontent.com/zyelda/zyelda/output/snake.svg" width="100%" alt="Ular memakan kotak kontribusi GitHub">
+<picture><img src="https://raw.githubusercontent.com/zyelda/zyelda/output/snake.svg" width="100%" alt="Ular memakan kotak kontribusi GitHub"></picture>
 
 ## Karya
 
@@ -39,8 +39,8 @@ Kode sumber: [Garis Rinjani](https://github.com/zyelda/garis-rinjani), [BISINDO 
 
 ## Saat ini
 
-<img src="https://raw.githubusercontent.com/zyelda/zyelda/output/musik-id.svg" width="412" alt="Lagu terakhir diputar"> <img src="https://raw.githubusercontent.com/zyelda/zyelda/output/coding-id.svg" width="412" alt="Bahasa coding 7 hari terakhir">
-<img src="https://raw.githubusercontent.com/zyelda/zyelda/output/lombok-id.svg" width="412" alt="Cuaca, jam, dan fase bulan di Mataram"> <img src="https://raw.githubusercontent.com/zyelda/zyelda/output/github-id.svg" width="412" alt="Statistik GitHub">
+<picture><img src="https://raw.githubusercontent.com/zyelda/zyelda/output/musik-id.svg" width="412" alt="Lagu terakhir diputar"></picture> <picture><img src="https://raw.githubusercontent.com/zyelda/zyelda/output/coding-id.svg" width="412" alt="Bahasa coding 7 hari terakhir"></picture>
+<picture><img src="https://raw.githubusercontent.com/zyelda/zyelda/output/lombok-id.svg" width="412" alt="Cuaca, jam, dan fase bulan di Mataram"></picture> <picture><img src="https://raw.githubusercontent.com/zyelda/zyelda/output/github-id.svg" width="412" alt="Statistik GitHub"></picture>
 <picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/zyelda/zyelda/output/kota-id-hp.svg"><img src="https://raw.githubusercontent.com/zyelda/zyelda/output/kota-id.svg" width="100%" alt="Kontribusi setahun dalam 3D"></picture>
 
 Panel diperbarui otomatis, kira-kira tiap 30 menit.
@@ -60,7 +60,7 @@ Buka Issue lewat tombol ini. Bintang dengan nama akunmu tampil setelah saya setu
 </details>
 
 <details open>
-<summary><img src="assets/tombol-bahasa-en.svg" height="42" alt="English"></summary>
+<summary><picture><img src="assets/tombol-bahasa-en.svg" height="42" alt="English"></picture></summary>
 
 <br>
 
@@ -77,7 +77,7 @@ UI/UX designer and web developer in Lombok, Indonesia. Informatics student at th
 <a href="https://www.linkedin.com/in/aditias-zulmatoriq-5174752a6"><img src="assets/tombol-linkedin.svg" height="42" alt="LinkedIn"></a>
 <a href="mailto:zulmatoriq123@gmail.com"><img src="assets/tombol-email-en.svg" height="42" alt="Send email"></a>
 
-<img src="https://raw.githubusercontent.com/zyelda/zyelda/output/snake.svg" width="100%" alt="A snake eating the GitHub contribution squares">
+<picture><img src="https://raw.githubusercontent.com/zyelda/zyelda/output/snake.svg" width="100%" alt="A snake eating the GitHub contribution squares"></picture>
 
 ## Work
 
@@ -98,8 +98,8 @@ Source code: [Garis Rinjani](https://github.com/zyelda/garis-rinjani), [BISINDO 
 
 ## Right now
 
-<img src="https://raw.githubusercontent.com/zyelda/zyelda/output/musik-en.svg" width="412" alt="Last played song"> <img src="https://raw.githubusercontent.com/zyelda/zyelda/output/coding-en.svg" width="412" alt="Coding languages in the last 7 days">
-<img src="https://raw.githubusercontent.com/zyelda/zyelda/output/lombok-en.svg" width="412" alt="Weather, time and moon phase in Mataram"> <img src="https://raw.githubusercontent.com/zyelda/zyelda/output/github-en.svg" width="412" alt="GitHub statistics">
+<picture><img src="https://raw.githubusercontent.com/zyelda/zyelda/output/musik-en.svg" width="412" alt="Last played song"></picture> <picture><img src="https://raw.githubusercontent.com/zyelda/zyelda/output/coding-en.svg" width="412" alt="Coding languages in the last 7 days"></picture>
+<picture><img src="https://raw.githubusercontent.com/zyelda/zyelda/output/lombok-en.svg" width="412" alt="Weather, time and moon phase in Mataram"></picture> <picture><img src="https://raw.githubusercontent.com/zyelda/zyelda/output/github-en.svg" width="412" alt="GitHub statistics"></picture>
 <picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/zyelda/zyelda/output/kota-en-hp.svg"><img src="https://raw.githubusercontent.com/zyelda/zyelda/output/kota-en.svg" width="100%" alt="A year of contributions in 3D"></picture>
 
 The panels refresh automatically, about every 30 minutes.
