@@ -22,7 +22,7 @@ jobs:
           gh label create star-pending --color DD931F --description "Menunggu persetujuan" --force
           gh label create star-ok --color 7DB8A4 --description "Tampilkan di langit pengunjung" --force
           gh issue edit "$NOMOR" --add-label star-pending
-          gh issue comment "$NOMOR" --body "Terima kasih. Bintangmu tampil setelah saya setujui. / Thank you. Your star appears once I approve it."
+          gh issue comment "$NOMOR" --body "Thank you. Your star appears once I approve it."
 
   setujui:
     if: github.event.action == 'labeled' && github.event.label.name == 'star-ok' && startsWith(github.event.issue.title, 'Star')
@@ -50,4 +50,4 @@ jobs:
           git diff --cached --quiet || { git commit -m "Tambah bintang tamu"; git push; }
           gh workflow run panel.yml --ref main
           gh issue edit "$NOMOR" --remove-label star-pending || true
-          gh issue close "$NOMOR" --comment "Bintangmu sudah masuk dan tampil dalam beberapa menit. / Your star is in and appears within a few minutes."
+          gh issue close "$NOMOR" --comment "Your star is in and appears within a few minutes."
